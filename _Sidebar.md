@@ -1,2 +1,0 @@
-- ### [Bill of materials](https://github.com/naomisilver/Novostok/wiki/Bill%E2%80%90of%E2%80%90Materials)
-- ### [3D printing and enclosure post-processing](https://github.com/naomisilver/Novostok/wiki/3D-Printing-and-Enclosure-Post%E2%80%90processing)
