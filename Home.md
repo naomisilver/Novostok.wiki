@@ -4,7 +4,7 @@ Welcome to the build documentation for **Novostok**, an open-source handheld emu
 
 This guide walks through each major step of construction and configuration, including hardware setup, enclosure printing, input handling and software installation.
 
-## Sections
+## Materials and cost breakdown
 
 - [Bill of Materials](https://github.com/naomisilver/Novostok/wiki/Bill%E2%80%90of%E2%80%90Materials)
 
