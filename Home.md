@@ -7,6 +7,9 @@ This guide walks through each major step of construction and configuration, incl
 ## Sections
 
 - [Bill of Materials](https://github.com/naomisilver/Novostok/wiki/Bill%E2%80%90of%E2%80%90Materials)
+
+## Build guides
+
 - [3D Printing & Enclosure Post-processing](./3D-Printing-and-Enclosure)
 - [Soldering & Wiring](./Soldering-and-Wiring)
 - [Input Handling (Pico + ADS1115)](./Input-Handling)
