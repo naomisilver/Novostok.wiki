@@ -60,14 +60,9 @@ They are separated into categories for convenience. Note, the pricing is at the 
 
 | Item                  | Description                        | Qty | Unit price | Total     | Link                 | Notes                       |
 | :-------------------: | :--------------------------------: | :-: | :--------: | :-------: | :------------------: | :-------------------------: |
-| Soldering iron        | Main SBC                           | 1   | £76.50     | £76.50    |  |
-| MMultimeter           | Input handling via USB HID         | 1   | £4.80      | £4.80     |  | 
-| M3 tap bit            | Reads analogue joystick input      | 1   | £4.99      | £4.99     |  | 
-| M3-M8 tap wrench      | Face, D-Pad                        | 8   | £0.125     | £2.50     |  | 
-| Tactile buttons       | Shoulder buttons, start and select | 4   | £0.24      | £4.80     |  | 
-| Joysticks             | Analogue joysticks                 | 2   | £4.60      | £9.20     |  |
-| Display               | Primary display, DSI interface     | 1   | £46.30     | £46.30    |  |
-| USB Micro B cable     | Used for Pico power                | 1   | £1.96      | £5.88     |  |
+| Helping hands         | very handy (haha) in holding components while soldering | 1   | £7.88     | £7.88    | [Buy](https://amzn.eu/d/1Cm7QhI) | Lifesaver when tinning wires or when you need that third hand
+| Isopropyl alcohol     | helpful in cleaning up flux paste        | 1   | £6.59      | £6.59     | [Buy](https://amzn.eu/d/fNBBVKc) | Super easy to just wipe away residual flux and prevent oxidization and eroding 
+| An emotional support miku | To save you from the brink of insanity      | 1   | £424.95      | £424.95     | [Buy](https://hobbyfigures.co.uk/collections/hatsune-miku/products/hatsune-miku-pvc-statue-1-7-39s-special-day-ver-24cm) | This may be in the optional section but this is 110% required and an absolute must for this project.
 
 ---
 
