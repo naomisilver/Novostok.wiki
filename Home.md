@@ -1,0 +1,20 @@
+# Novostok Build Guide
+
+Welcome to the build documentation for **Novostok**, an open-source handheld emulation console built around the Raspberry Pi 5 and Pi Pico.
+
+This guide walks through each major step of construction and configuration, including hardware setup, enclosure printing, input handling, and software installation.
+
+## Sections
+
+- [Bill of Materials (BOM)](./Bill-of-Materials)
+- [3D Printing & Enclosure Post-processing](./3D-Printing-and-Enclosure)
+- [Soldering & Wiring](./Soldering-and-Wiring)
+- [Input Handling (Pico + ADS1115)](./Input-Handling)
+- [Software Setup (RetroPie + Pi OS Lite)](./Software-Setup)
+
+---
+
+## Licensing
+
+Hardware and software are licensed under [MIT](../blob/main/LICENSE).  
+Documentation is reference-only under [CC BY-ND 4.0](../blob/main/docs/LICENSE.docs).
