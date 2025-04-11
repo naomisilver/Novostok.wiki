@@ -65,3 +65,9 @@ Once printing is complete:
 ---
 
 > Warning: Wear eye protection and a mask while sanding or drilling. This process produces plastic dust that you don’t want in your lungs.
+
+---
+
+[Forward to soldering and wiring](https://github.com/naomisilver/Novostok/wiki/Soldering-and-Wiring)
+
+[Back to wiki](https://github.com/naomisilver/Novostok/wiki)
