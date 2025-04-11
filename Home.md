@@ -6,7 +6,7 @@ This guide walks through each major step of construction and configuration, incl
 
 ## Materials and cost breakdown
 
-- [Bill of Materials](https://github.com/naomisilver/Novostok/wiki/Bill%E2%80%90of%E2%80%90Materials)
+- [Bill of Materials](https://github.com/naomisilver/Novostok/wiki/Bill-of-Materials)
 
 ## Build guides
 
