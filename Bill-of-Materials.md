@@ -1,5 +1,3 @@
-# Bill of materials 
-
 They are separated into categories for convenience. Note, the pricing is at the time of writing and is subject to change, for the most accurate representation of pricing, please follow the link to view the item.
 
 ---
