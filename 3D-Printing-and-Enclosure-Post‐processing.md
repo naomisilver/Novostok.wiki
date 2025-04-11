@@ -1,5 +1,3 @@
-# 3D Printing & Enclosure Post-Processing
-
 > This version of the Novostok (V0.5) is a proof-of-concept and not intended as a final retail-style unit. That said, you are welcome to replicate it! A future version will include fully realised custom PCBs and a more refined design, as stated in the readme, a new repo will be made for the V2.
 
 ---
