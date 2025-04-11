@@ -11,9 +11,9 @@ This guide walks through each major step of construction and configuration, incl
 ## Build guides
 
 
-**1.** [3D Printing & Enclosure Post-processing](./3D-Printing-and-Enclosure)
+**1.** [3D Printing & Enclosure Post-processing](https://github.com/naomisilver/Novostok/wiki/3D-Printing-and-Enclosure-Post%E2%80%90processing)
 
-**2.** [Soldering & Wiring](./Soldering-and-Wiring)
+**2.** [Soldering & Wiring](https://github.com/naomisilver/Novostok/wiki/Soldering-and-Wiring)
 
 **3.** [Input Handling (Pico + ADS1115)](./Input-Handling)
 
