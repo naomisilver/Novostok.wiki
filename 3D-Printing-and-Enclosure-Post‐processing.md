@@ -14,7 +14,7 @@ For example (the settings used by me):
 
 Adjust for your machine and filament — PETG, PLA, or ABS all work with different trade-offs.
  
-> note, PLA is not recommended given it's lower glass transition temperature. Unlikely to be an issue but is something to be avoided
+> note, PLA is not recommended given it's lower glass transition temperature. Unlikely to be an issue but is something to be noted
 
 ---
 
@@ -23,11 +23,22 @@ Adjust for your machine and filament — PETG, PLA, or ABS all work with differe
 Once your slicing settings are finalised:
 
 - Use the generated print file/code
-- Ensure the "Top 0.5.3" model is printed first, this will be tapped first
+- Ensure the "Top 0.5.3" model is printed first, this will be tapped next
 
 ---
 
 ## Post-Processing
+
+While the top is printing:
+
+1. **Prep the PCBs**
+   - Take 2 3x7cm and 3 2x8cm proto-pcbs and cut them to size according to the reference sheet below. (Note, side cutters work well here, or alternatively, score with a knife and snap them)
+    
+     <img src="https://github.com/naomisilver/Novostok/blob/main/assets/images/PCB%20Guide.png" width="960">
+
+     > where the red circles are the holes to be drilled to 2mm diamter, also feel free to sand down any rough edges, not necessary but looks nicer
+
+   - Place in your buttons as seen above.
 
 Once printing is complete:
 
